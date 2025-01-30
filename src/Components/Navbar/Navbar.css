@@ -1,0 +1,85 @@
+/* General Navbar Styling */
+.fixed-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000; /* Ensures the navbar stays on top */
+  background-color: rgba(44, 62, 80, 0.9); /* Semi-transparent dark background */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+}
+
+/* Navbar Brand */
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: rgb(62, 231, 240); /* Highlight color for brand */
+}
+
+/* Navbar Links */
+.nav-link {
+  color: #dfe6e9;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 10px 15px;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: rgb(62, 231, 240); /* Highlight on hover */
+  text-decoration: underline;
+  text-decoration-color: rgb(106, 92, 230); /* Underline color */
+  background-color: rgba(255, 255, 255, 0.1); /* Subtle background on hover */
+  border-radius: 5px;
+}
+
+/* Responsive Navbar Toggler */
+.navbar-toggler {
+  border: none;
+  background-color: transparent;
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=UTF8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba%28255, 255, 255, 0.9%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(44, 62, 80, 0.95); /* Full background for mobile */
+    padding: 15px;
+    border-radius: 8px;
+  }
+
+  .nav-link {
+    margin: 5px 0;
+    text-align: center;
+    width: 100%;
+    border-radius: 5px;
+  }
+}
+
+@media (min-width: 992px) {
+  .navbar-nav {
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+}
+
+/* Active Link Styling */
+.nav-link.active {
+  color: rgb(106, 92, 230);
+  font-weight: bold;
+  background-color: rgba(106, 92, 230, 0.1);
+  border-radius: 5px;
+}

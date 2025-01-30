@@ -1,0 +1,110 @@
+/* General styling for ProjectDetail */
+.project-detail-container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    justify-content: center;
+    margin-left: 320px;
+  }
+  
+  .btn-back {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin-bottom: 1rem;
+  }
+  
+  .btn-back:hover {
+    background-color: #0056b3;
+  }
+  
+  .project-detail-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+  }
+  
+  .project-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 1rem;
+  }
+  
+  .image-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+  
+  .project-image {
+    width: 300px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    
+  }
+  
+  .project-image:hover {
+    transform: scale(1.05); /* Image zoom on hover */
+  }
+  
+  .project-description {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 2rem;
+  }
+  
+  .btn-visit {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn-visit:hover {
+    background-color: #218838;
+  }
+ 
+
+  
+  /* Responsive Styling */
+  @media (max-width: 768px) {
+    .project-title {
+      font-size: 1.5rem;
+    }
+  
+    .project-image {
+      width: 250px;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .project-title {
+      font-size: 1.2rem;
+    }
+  
+    .project-image {
+      width: 200px;
+    }
+  
+    .btn-visit {
+      padding: 8px 16px;
+    }
+  }
+  

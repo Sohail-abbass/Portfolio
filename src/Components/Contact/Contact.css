@@ -1,0 +1,17 @@
+.Contact {
+    margin: 20px;
+    background-color: #f8f9fa; /* Light background for the form */
+    border-radius: 8px; /* Rounded corners */
+    padding: 30px; /* Padding around the form */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    margin: auto;
+}
+
+.showFormResult {
+    background-color: #e9ecef; /* Light grey background for results */
+    border-radius: 8px; /* Rounded corners */
+}
+
+.card {
+    border: 1px solid #007bff; /* Blue border for the result card */
+}

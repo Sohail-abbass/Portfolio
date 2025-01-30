@@ -1,0 +1,59 @@
+ .experience-container {
+    background-color: #312626;
+    padding: 30px;
+  } 
+
+  
+  .heading1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+
+  }
+  
+  .heading2 {
+    font-size: 1.1rem;
+    font-weight: normal;
+    color:white;
+
+  }
+  
+  .spanTag {
+    font-size: 1rem;
+    color: #777;
+  }
+  .content{
+    background-color: #312626;
+  }
+
+  
+  .experience-card {
+  width:700px;
+    margin: 5px;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: #474444;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border: 1 px solid #777;
+  }
+  
+  .line {
+  
+
+    border-left: 2px solid rgb(25, 169, 252);
+    height: auto;
+    margin: 0 10px;
+    margin-left: 200px;
+  }
+  
+  @media (max-width: 768px) {
+    .experience-cards {
+   width:70%;
+    }
+    .line{
+      margin-left: 5px;
+      height: auto;
+    }
+  
+  }
+  

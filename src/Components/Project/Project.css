@@ -1,0 +1,72 @@
+/* General Project Container */
+.project-container {
+    margin-top: 20px;
+  }
+  
+  /* Styling for the cards */
+  .custom-card {
+    /* width: 13rem; Fixed width for all cards */
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .custom-card:hover {
+    transform: translateY(-5px); /* Lift card on hover */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Image Styling */
+  .custom-card-img {
+    width: 100%;
+    height: 180px; /* Fixed height to make images consistent */
+    object-fit: cover; /* Ensures images fill the area without distortion */
+  }
+  
+  /* Card Body Styling */
+  .custom-card .card-body {
+    background-color: #f8f9fa; /* Light background */
+    padding: 1rem;
+  }
+  
+  .custom-card .card-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.5rem;
+  }
+  
+  .custom-card .card-text {
+    color: #666;
+    font-size: 0.9rem;
+  }
+  
+  /* Hover effect on images */
+  .custom-card-img:hover {
+    opacity: 0.9; /* Image fades slightly on hover */
+    transition: opacity 0.3s ease;
+  }
+  
+  .tech{
+    font-size: 20px;
+    font-weight: 600;
+      color:white;
+      background-color: #2d87e7;
+      padding: 5px;
+   border-radius: 10px;
+      margin: 3px;
+    }
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .custom-card {
+      width: 12rem; /* Adjust card width for smaller screens */
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .custom-card {
+      width: 100%; /* Full width on very small screens */
+    }
+  }
+  

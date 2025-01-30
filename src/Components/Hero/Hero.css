@@ -1,0 +1,143 @@
+/* General styling for Hero section */
+.hero-container {
+  position: relative;
+  height: 90vh;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-left-content {
+    width: 65%;
+  background-color: rgba(0, 0, 0, 0.7); /* Dark transparent background */
+  color: white;
+  border-radius: 15px;
+  padding: 30px;
+  /* max-width: 600px; */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeInUp 1s ease-out forwards;
+
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.skills-title {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.skill-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skill-item {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+}
+
+.skill-item input {
+  margin-right: 10px;
+  accent-color: #ffcc00; /* Custom color for checkboxes */
+}
+
+.skill-item label {
+  font-weight: normal;
+}
+
+.skill-item input:checked + label {
+  color: #ffcc00;
+  /* text-decoration: line-through; */
+}
+hero-right-image {
+  opacity: 0;
+  margin-right: 10px;
+  animation: fadeInRight 1s ease-out forwards;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-image {
+  border-radius: 50%;
+  max-width: 100%;
+  max-height: 400px;
+  width: auto;
+  height: auto;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.1);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInRight {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.page-appear .hero-left-content,
+.page-appear .hero-right-image {
+  animation: none;
+  opacity: 1;
+  transform: translateY(0) translateX(0);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column; /* Stack the content vertically on smaller screens */
+    justify-content: flex-start;
+  }
+
+  .hero-left-content {
+    width: 100%;
+    padding: 20px;
+    flex-wrap: wrap;
+  }
+  
+    .hero-right-image {
+      width: 100%;
+      margin: 0;
+      padding: 10px;
+    }
+  
+    .hero-image {
+      width: 100%;
+      height: auto;
+      max-height: none;
+      object-fit: cover; /* Ensures the image covers its container proportionally */
+    }
+  }
+
